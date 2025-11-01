@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🎸 Music Key & Chord Generator</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+      font-family: "Segoe UI", sans-serif;
+      background-color: #163b4d; /* constant background */
+      color: #fff;
+      text-align: center;
+      padding: 50px;
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: center;
+    }
+
+    h1 {
+      margin-bottom: 20px;
+    }
+
+    p {
+      max-width: 600px;
+      margin-bottom: 30px;
+      line-height: 1.4;
+    }
+
+    button {
+      background: #1db954;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      padding: 10px 20px;
+      margin: 10px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    button:hover {
+      background: #17a347;
+    }
+
+    #output {
+      margin-top: 30px;
+      white-space: pre-line;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+  <h1>🎵 Music Key & Chord Generator</h1>
+  <p>
+    Click below to generate a random key & chords, then to build the chords for that key!
+  </p>
+
+  <button onclick="generateChords()">🎶 Generate Chords</button>
+  <button onclick="buildChord()">🎸 Build a Chord</button>
+
+  <div id="output"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
